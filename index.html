@@ -3,6 +3,28 @@
 <head>
 
   <meta charset="utf-8">
+  <script>
+    (function () {
+      var PAGE = {en:1, sk:1};
+      var lang = "en";
+      try {
+        var q = (new URLSearchParams(location.search).get("lang") || "").toLowerCase().split("-")[0];
+        if (q === "zh") q = "zh";
+        var saved = null;
+        try { saved = (localStorage.getItem("pepo-lang") || "").toLowerCase().split("-")[0]; } catch (e) {}
+        var nav = ((navigator.language || navigator.userLanguage || "") + "").toLowerCase();
+        if (q && PAGE[q]) lang = q;
+        else if (saved && PAGE[saved]) lang = saved;
+        else if (nav.indexOf("sk") === 0) lang = "sk";
+      } catch (e) {}
+      window.__pepoLang = lang;
+      document.documentElement.setAttribute("lang", lang);
+      if (lang !== "en") document.documentElement.classList.add("i18n-pending");
+      setTimeout(function () { document.documentElement.classList.remove("i18n-pending"); }, 2500);
+    })();
+  </script>
+  <style>html.i18n-pending body { visibility: hidden; }</style>
+  <noscript><style>html.i18n-pending body { visibility: visible !important; }</style></noscript>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pepo Studios</title>
   <meta name="description" content="Free games you print at home from Pepo Studios. Print it. Cut it. Play it together. For every family, especially families who can't buy games from a shop.">
@@ -4665,7 +4687,7 @@
 <details class="mk-dd"><summary>Explore ▾</summary><ul><li><a href="summer-trip/">Summer Trip Vlog</a></li><li><a href="#spinner-title">Spinners</a></li><li><a href="#spinner-club-title">Spinner Club</a></li><li><a href="#flipbook-title">Flipbook</a></li><li><a href="#animation-title">Animation</a></li><li><a href="#physics-title">Physics</a></li><li><a href="#gadgets-title">Gadgets</a></li><li><a href="#printables">Printables</a></li><li><a href="#about-pepo-studios">About</a></li></ul></details>
 <details class="mk-dd"><summary>More ▾</summary><ul><li><a href="summer-trip/">Summer Trip Vlog</a></li><li><a href="neurodiversity.html">Neurodiverse Hub</a></li><li><a href="neurodiversity.html">Neurodiversity Awareness</a></li><li><a href="#printables">Free printables</a></li><li><a href="https://pepostudios.au/planners.html">Planners</a></li><li><a href="#mr-pepo-journal">Free journal</a></li><li><a href="https://www.youtube.com/@MrPepoLifeHacks">Grown-ups</a></li><li><a href="#support">Support flyer</a></li><li><a href="#web-pages">Web pages</a></li><li><a href="#book">Book a chat</a></li><li><a href="#work">Our work</a></li><li><a href="#kind-words">Kind words</a></li><li><a href="#prices">Prices</a></li></ul></details>
 </nav>
-<details class="mk-dd mk-lang"><summary aria-label="Language"><svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5c3 3.2 3 15.8 0 19M12 2.5c-3 3.2-3 15.8 0 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary><ul><li><a href="https://pepostudios.au/index.html#free-stories" hreflang="en" lang="en">English</a></li><li><a href="https://pepostudios.au/stories/es/not-so-spooky-night.html" hreflang="es" lang="es">Español</a></li><li><a href="https://pepostudios.au/stories/zh/not-so-spooky-night.html" hreflang="zh" lang="zh">中文</a></li><li><a href="https://pepostudios.au/stories/sk/not-so-spooky-night.html" hreflang="sk" lang="sk">Slovenčina</a></li><li><a href="https://pepostudios.au/stories/de/not-so-spooky-night.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="https://pepostudios.au/stories/fr/not-so-spooky-night.html" hreflang="fr" lang="fr">Français</a></li><li><a href="https://pepostudios.au/stories/pl/not-so-spooky-night.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="https://pepostudios.au/stories/ja/not-so-spooky-night.html" hreflang="ja" lang="ja">日本語</a></li></ul></details>
+<details class="mk-dd mk-lang"><summary aria-label="Language"><svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5c3 3.2 3 15.8 0 19M12 2.5c-3 3.2-3 15.8 0 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary><ul><li><a href="?lang=en" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="https://pepostudios.au/stories/es/not-so-spooky-night.html" hreflang="es" lang="es">Español</a></li><li><a href="https://pepostudios.au/stories/zh/not-so-spooky-night.html" hreflang="zh" lang="zh">中文</a></li><li><a href="?lang=sk" hreflang="sk" lang="sk">Slovenčina</a></li><li><a href="https://pepostudios.au/stories/de/not-so-spooky-night.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="https://pepostudios.au/stories/fr/not-so-spooky-night.html" hreflang="fr" lang="fr">Français</a></li><li><a href="https://pepostudios.au/stories/pl/not-so-spooky-night.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="https://pepostudios.au/stories/ja/not-so-spooky-night.html" hreflang="ja" lang="ja">日本語</a></li></ul></details>
 </div>
   </header>
   <main>
@@ -4935,12 +4957,12 @@
               <p class="story-spooky-tag">A Halloween bedtime story</p>
               <p class="story-bind-lead">A Halloween bedtime story. The pumpkins glow, then something goes thump-thump outside. Mr. Pepo, Luna, Howie and Sakura go to see. Colour cover, black and white pages to colour in.</p>
               <div class="story-spooky-actions">
-                <a class="story-bind-button" href="https://pepostudios.au/downloads/books/not-so-spooky-night.pdf" target="_blank" rel="noopener noreferrer">Read online</a>
+                <a class="story-bind-button" href="https://pepostudios.au/downloads/books/not-so-spooky-night.pdf" data-i18n-href-sk="https://pepostudios.au/stories/sk/not-so-spooky-night.html" target="_blank" rel="noopener noreferrer">Read online</a>
                 <a class="story-bind-button story-spooky-alt" href="https://pepostudios.au/downloads/books/not-so-spooky-night.pdf" download="Mr-Pepo-Not-So-Spooky-Night.pdf">Download free</a>
               </div>
               <p class="book-share-ask">Loved it? Share this free book with one parent who needs it.</p>
               <p class="story-spooky-meta">PDF, 26 pages, about 3 MB. Square pages, easy to print at home.</p>
-              <p class="story-lang-row">Read online in: <a href="https://pepostudios.au/stories/es/not-so-spooky-night.html" hreflang="es" lang="es">Español</a> · <a href="https://pepostudios.au/stories/zh/not-so-spooky-night.html" hreflang="zh" lang="zh">中文</a> · <a href="https://pepostudios.au/stories/sk/not-so-spooky-night.html" hreflang="sk" lang="sk">Slovenčina</a> · <a href="https://pepostudios.au/stories/de/not-so-spooky-night.html" lang="de">Deutsch</a> · <a href="https://pepostudios.au/stories/fr/not-so-spooky-night.html" lang="fr">Français</a> · <a href="https://pepostudios.au/stories/pl/not-so-spooky-night.html" lang="pl">Polski</a> · <a href="https://pepostudios.au/stories/ja/not-so-spooky-night.html" lang="ja">日本語</a></p>
+              <p class="story-lang-row">Read online in: <a href="https://pepostudios.au/stories/es/not-so-spooky-night.html" hreflang="es" lang="es">Español</a> · <a href="https://pepostudios.au/stories/zh/not-so-spooky-night.html" hreflang="zh" lang="zh">中文</a> · <a href="?lang=sk" hreflang="sk" lang="sk">Slovenčina</a> · <a href="https://pepostudios.au/stories/de/not-so-spooky-night.html" lang="de">Deutsch</a> · <a href="https://pepostudios.au/stories/fr/not-so-spooky-night.html" lang="fr">Français</a> · <a href="https://pepostudios.au/stories/pl/not-so-spooky-night.html" lang="pl">Polski</a> · <a href="https://pepostudios.au/stories/ja/not-so-spooky-night.html" lang="ja">日本語</a></p>
               <p class="story-spooky-amazon">Prefer a real book to hold? <span>A printed copy will be on Amazon soon</span> for a small cost.</p>
             </div>
           </div>
@@ -6524,5 +6546,6 @@ document.addEventListener('click', function(e) {
 });
 </script>
 <script data-goatcounter="https://pepostudios.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script src="assets/pepo-i18n.js"></script>
 </body>
 </html>

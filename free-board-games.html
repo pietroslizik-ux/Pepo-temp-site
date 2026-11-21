@@ -3,6 +3,28 @@
 <head>
 
   <meta charset="utf-8">
+  <script>
+    (function () {
+      var PAGE = {en:1, sk:1};
+      var lang = "en";
+      try {
+        var q = (new URLSearchParams(location.search).get("lang") || "").toLowerCase().split("-")[0];
+        if (q === "zh") q = "zh";
+        var saved = null;
+        try { saved = (localStorage.getItem("pepo-lang") || "").toLowerCase().split("-")[0]; } catch (e) {}
+        var nav = ((navigator.language || navigator.userLanguage || "") + "").toLowerCase();
+        if (q && PAGE[q]) lang = q;
+        else if (saved && PAGE[saved]) lang = saved;
+        else if (nav.indexOf("sk") === 0) lang = "sk";
+      } catch (e) {}
+      window.__pepoLang = lang;
+      document.documentElement.setAttribute("lang", lang);
+      if (lang !== "en") document.documentElement.classList.add("i18n-pending");
+      setTimeout(function () { document.documentElement.classList.remove("i18n-pending"); }, 2500);
+    })();
+  </script>
+  <style>html.i18n-pending body { visibility: hidden; }</style>
+  <noscript><style>html.i18n-pending body { visibility: visible !important; }</style></noscript>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Free Printable Board Games | Pepo Studios</title>
   <meta name="description" content="You never need to buy a physical board game again. All you need is a printer and Pepo Studios. Free printable paper chess, checkers, dominoes and more.">
@@ -4204,5 +4226,6 @@ document.addEventListener('click', function(e) {
 </script>
 <script data-goatcounter="https://pepostudios.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script src="assets/pepo-helper.js"></script>
+  <script src="assets/pepo-i18n.js"></script>
 </body>
 </html>
