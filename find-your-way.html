@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>
+    (function () {
+      var PAGE = {en:1, sk:1, hi:1, bn:1, ta:1};
+      var lang = "en";
+      try {
+        var q = (new URLSearchParams(location.search).get("lang") || "").toLowerCase().split("-")[0];
+        var saved = null;
+        try { saved = (localStorage.getItem("pepo-lang") || "").toLowerCase().split("-")[0]; } catch (e) {}
+        var nav = ((navigator.language || navigator.userLanguage || "") + "").toLowerCase();
+        if (q && PAGE[q]) lang = q;
+        else if (saved && PAGE[saved]) lang = saved;
+        else {
+          var n = (nav.split("-")[0] || "");
+          if (n && n !== "en" && PAGE[n]) lang = n;
+        }
+      } catch (e) {}
+      window.__pepoLang = lang;
+      document.documentElement.setAttribute("lang", lang);
+      if (lang !== "en") document.documentElement.classList.add("i18n-pending");
+      setTimeout(function () { document.documentElement.classList.remove("i18n-pending"); }, 2500);
+    })();
+  </script>
+  <style>html.i18n-pending body { visibility: hidden; }</style>
+  <noscript><style>html.i18n-pending body { visibility: visible !important; }</style></noscript>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find Your Way | Survival basics for curious kids | Pepo Studios</title>
+  <meta name="description" content="Find Your Way from Pepo Studios. Can you help me? Survival basics for curious kids: a shadow stick compass, safe thinking about food and water, and games you can play with a grown-up. Free to print.">
+  <link rel="canonical" href="https://pepostudios.au/find-your-way.html">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 140'%3E%3Ctext x='64' y='86' text-anchor='middle' font-size='72' font-family='Pacifico, serif' fill='%233a2a14'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&amp;family=Pacifico&amp;family=Nunito:wght@400;700;800&amp;family=Noto+Sans+Devanagari:wght@400;700&amp;family=Noto+Sans+Bengali:wght@400;700&amp;family=Noto+Sans+Tamil:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style id="pepo-indian-fonts">html[lang=hi] body,html[lang=hi] h2,html[lang=hi] h3,html[lang=hi] p,html[lang=hi] li,html[lang=hi] a,html[lang=hi] button,html[lang=hi] label,html[lang=hi] summary,html[lang=hi] td,html[lang=hi] th,html[lang=hi] figcaption{font-family:"Noto Sans Devanagari","Nunito","Trebuchet MS","Segoe UI",sans-serif}
+html[lang=bn] body,html[lang=bn] h2,html[lang=bn] h3,html[lang=bn] p,html[lang=bn] li,html[lang=bn] a,html[lang=bn] button,html[lang=bn] label,html[lang=bn] summary,html[lang=bn] td,html[lang=bn] th,html[lang=bn] figcaption{font-family:"Noto Sans Bengali","Nunito","Trebuchet MS","Segoe UI",sans-serif}
+html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=ta] li,html[lang=ta] a,html[lang=ta] button,html[lang=ta] label,html[lang=ta] summary,html[lang=ta] td,html[lang=ta] th,html[lang=ta] figcaption{font-family:"Noto Sans Tamil","Nunito","Trebuchet MS","Segoe UI",sans-serif}</style>
+  <link rel="stylesheet" href="assets/pepo-mark.css">
+  <link rel="stylesheet" href="https://pepostudios.au/assets/pepo-helper.css">
+  <style>
+    :root {
+      --cream: #FDF8EE;
+      --brown: #8C5F3C;
+      --yellow: #F5C85A;
+      --light: #FAECCD;
+      --ink: #46321F;
+      --safety: #8B2E1F;
+      --title: "Pacifico", "Segoe Script", "Comic Sans MS", cursive;
+      --hand: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      --sans: "Nunito", "Trebuchet MS", "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: var(--cream);
+      color: var(--ink);
+    }
+    body {
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      line-height: 1.55;
+    }
+    a { color: var(--brown); }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--brown);
+      outline-offset: 3px;
+    }
+    .wrap { width: min(980px, calc(100% - 32px)); margin: 0 auto; }
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--yellow);
+      border-bottom: 3px solid var(--brown);
+    }
+    .site-nav:has(details[open]) { z-index: 80; }
+    .site-nav .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 18px;
+      min-height: 70px;
+      padding: 8px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      flex: 0 0 auto;
+    }
+    .brand span {
+      font-family: var(--title);
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+    .brand svg { width: 42px; height: auto; display: block; }
+    .nav-links.mk {
+      display: flex !important;
+      gap: 16px;
+      align-items: center;
+      margin-left: auto;
+      flex-wrap: nowrap;
+      overflow: visible !important;
+    }
+    .nav-links a, .mk-dd > summary {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+      min-height: 48px;
+      padding: 8px 6px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .nav-links a:hover, .footer-links a:hover { text-decoration: underline; }
+    .nav-links a[aria-current="page"] { text-decoration: underline; }
+    .mk-dd { position: relative; }
+    .mk-dd summary { list-style: none; cursor: pointer; }
+    .mk-dd summary::-webkit-details-marker { display: none; }
+    .mk-dd ul {
+      position: absolute;
+      right: 0;
+      top: 130%;
+      background: #fffaf0;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.18);
+      padding: 8px 0;
+      margin: 0;
+      list-style: none;
+      min-width: 190px;
+      z-index: 80;
+      max-height: min(70vh, 28rem);
+      overflow-y: auto;
+    }
+    .mk-dd ul a { display: block; padding: 8px 16px; min-height: 44px; }
+    .mk-lang svg { width: 22px; height: 22px; }
+    .mk-lang a[aria-current] { background: var(--yellow); }
+    @media (max-width: 800px) {
+      .nav-links.mk > a:not(:first-child) { display: none; }
+      .site-nav .brand span { font-size: 1rem; }
+      .nav-links.mk { gap: 12px; }
+    }
+
+    main { padding: 18px 0 48px; }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 170px;
+      gap: 12px 18px;
+      align-items: end;
+      margin: 0 0 22px;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-family: var(--title);
+      font-weight: 400;
+      font-size: clamp(2.4rem, 7vw, 3.6rem);
+      line-height: 1.1;
+      color: var(--brown);
+    }
+    .hero .sub {
+      margin: 0 0 10px;
+      font-family: var(--hand);
+      font-size: clamp(1.15rem, 2.6vw, 1.45rem);
+      line-height: 1.3;
+    }
+    .hero .lede {
+      margin: 0;
+      font-weight: 700;
+    }
+    .hero-pepo { width: 100%; height: auto; display: block; }
+    .crew-row {
+      display: flex;
+      gap: 10px;
+      align-items: flex-end;
+      justify-content: flex-start;
+      margin: 8px 0 0;
+    }
+    .crew-row img { height: 88px; width: auto; display: block; }
+
+    .downloads {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 10px 18px;
+      background: var(--yellow);
+      color: var(--ink);
+      font-weight: 800;
+      text-decoration: none;
+      border: 3px solid var(--brown);
+      border-radius: 999px;
+    }
+    .btn:hover { background: #fff; }
+    .btn.secondary { background: var(--light); }
+
+    .note {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr);
+      gap: 16px 22px;
+      align-items: start;
+      background: #fff;
+      border: 3px solid var(--brown);
+      border-radius: 22px;
+      padding: 20px 20px 80px;
+      margin: 0 0 28px;
+    }
+    .note h2 {
+      margin: 0 0 10px;
+      font-family: var(--hand);
+      font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+    }
+    .note p { margin: 0 0 10px; }
+    .note p:last-child { margin-bottom: 0; }
+    .note img { width: 100%; height: auto; max-height: 280px; object-fit: contain; object-position: top; display: block; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 0 0 28px;
+      padding: 0;
+      list-style: none;
+    }
+    .cards article, .safety, .games {
+      background: var(--light);
+      border: 3px solid var(--brown);
+      border-radius: 20px;
+      padding: 16px 16px 14px;
+    }
+    .cards h2, .games h2, .safety h2, .section-title {
+      margin: 0 0 8px;
+      font-family: var(--hand);
+      font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+      color: var(--brown);
+    }
+    .cards h3, .games h3 {
+      margin: 14px 0 6px;
+      font-family: var(--hand);
+      font-size: 1.12rem;
+      color: var(--ink);
+    }
+    .cards p, .games p, .safety p, .cards li, .games li { margin: 0 0 8px; }
+    .cards ol, .cards ul, .games ul { margin: 0 0 8px; padding-left: 1.2em; }
+    .cards .pic {
+      display: block;
+      width: min(100%, 240px);
+      height: auto;
+      margin: 8px 0 10px;
+      border-radius: 12px;
+      border: 2px solid var(--brown);
+      background: #fff;
+    }
+    .safety {
+      background: #F8E4DC;
+      margin: 0 0 28px;
+    }
+    .safety h2, .safety .emergency { color: var(--safety); }
+    .emergency {
+      font-family: var(--title);
+      font-size: clamp(2rem, 5vw, 2.6rem);
+      line-height: 1;
+      margin: 8px 0 8px;
+    }
+    .games { margin: 0 0 28px; }
+    .game-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 16px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .game-grid li {
+      background: #fff;
+      border: 2px solid var(--brown);
+      border-radius: 14px;
+      padding: 12px 12px 8px;
+    }
+    .game-grid h3 { margin: 0 0 6px; }
+    .site-footer {
+      background: var(--brown);
+      color: var(--light);
+      padding: 22px 0 28px;
+    }
+    .site-footer a { color: var(--yellow); font-weight: 700; text-decoration: none; }
+    .site-footer a:hover { text-decoration: underline; }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin: 0 0 14px;
+    }
+    .site-footer .mark {
+      margin: 0;
+      font-weight: 800;
+    }
+    @media (min-width: 800px) {
+      .note { padding-right: 8rem; }
+    }
+        @media (max-width: 720px) {
+      .hero, .note, .cards, .game-grid { grid-template-columns: 1fr; }
+      .hero-pepo { max-width: 160px; }
+      .hero { justify-items: start; }
+    }
+  </style>
+</head>
+<body>
+  <span class="pepo-signature" aria-hidden="true">Pepo Studios</span>
+  <header class="site-nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 140" role="img" aria-label="Pepo Studios paper rocket logo">
+          <g transform="rotate(14 64 72)">
+            <polygon points="52,96 64,122 76,96" fill="#f0b429"/>
+            <polygon points="64,8 84,44 64,38 44,44" fill="#f0b429"/>
+            <polygon points="46,42 82,42 80,98 48,98" fill="#ffd23f"/>
+            <circle cx="64" cy="66" r="13" fill="#fff4c4" stroke="#3a2a14" stroke-width="2.4"/>
+            <text x="64" y="72" text-anchor="middle" font-family="Pacifico" font-size="18" fill="#3a2a14">P</text>
+          </g>
+        </svg>
+        <span>Pepo Studios</span>
+      </a>
+      <nav class="nav-links mk" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="free-board-games.html">Games</a>
+        <a href="index.html#free-stories">Free stories</a>
+        <a href="index.html#printables">Printables</a>
+        <a href="index.html#learn-at-home">Learn &amp; Make</a>
+        <a href="find-your-way.html" aria-current="page">Find Your Way</a>
+        <details class="mk-dd mk-lang">
+          <summary aria-label="Language"><svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5c3 3.2 3 15.8 0 19M12 2.5c-3 3.2-3 15.8 0 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+          <ul>
+            <li><a href="?lang=en" hreflang="en" lang="en">English</a></li>
+            <li><a href="https://pepostudios.au/stories/es/not-so-spooky-night.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="https://pepostudios.au/stories/zh/not-so-spooky-night.html" hreflang="zh" lang="zh">中文</a></li>
+            <li><a href="?lang=sk" hreflang="sk" lang="sk">Slovenčina</a></li>
+            <li><a href="https://pepostudios.au/stories/de/not-so-spooky-night.html" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="https://pepostudios.au/stories/fr/not-so-spooky-night.html" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="https://pepostudios.au/stories/pl/not-so-spooky-night.html" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="https://pepostudios.au/stories/ja/not-so-spooky-night.html" hreflang="ja" lang="ja">日本語</a></li>
+            <li><a href="?lang=hi" hreflang="hi" lang="hi">हिन्दी</a></li>
+            <li><a href="?lang=bn" hreflang="bn" lang="bn">বাংলা</a></li>
+            <li><a href="?lang=ta" hreflang="ta" lang="ta">தமிழ்</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <header class="hero">
+        <div>
+          <h1>Find Your Way</h1>
+          <p class="sub">Can you help me? Survival basics for curious kids</p>
+          <p class="lede">A free Pepo Studios booklet and activities you can try with a grown-up, using your hands, the sun, and a little patience.</p>
+          <div class="crew-row" aria-hidden="true">
+            <img src="images/find-your-way/sakura.png" alt="" width="200" height="262">
+            <img src="images/find-your-way/luna.png" alt="" width="150" height="404">
+            <img src="images/find-your-way/howie.png" alt="" width="160" height="328">
+          </div>
+        </div>
+        <img class="hero-pepo" src="images/find-your-way/mr-pepo.png" alt="Mr. Pepo, smiling, with his satchel" width="326" height="900">
+      </header>
+
+      <section class="note" aria-labelledby="pepo-note-title">
+        <img src="images/find-your-way/mr-pepo.png" alt="" width="326" height="900">
+        <div>
+          <h2 id="pepo-note-title">A note from Mr. Pepo</h2>
+          <p>I love technology and AI. Use them to get as smart as you can!</p>
+          <p>But the basics still matter, because technology gives up sometimes: power cuts, phone batteries that die, and satellites going down.</p>
+          <p>A calculator is great, but you should still know how to count without one. GPS is handy, but you should still know which way is north.</p>
+          <p>I'm not the biggest fan of reading, but I still know how to spell a little.</p>
+          <p>Almost any basic skill compares to something in life. The basics are the foundation under every shortcut.</p>
+        </div>
+      </section>
+
+      <p class="downloads">
+        <a class="btn" href="downloads/find-your-way/Find-Your-Way-Pepo-Studios-survival-basics-booklet.pdf" download="Find-Your-Way-Pepo-Studios-survival-basics-booklet.pdf">Download the free booklet (A4 PDF)</a>
+        <a class="btn secondary" href="downloads/find-your-way/shadow-stick-compass-A6.pdf" download="shadow-stick-compass-A6.pdf">Download the shadow stick card (A6 PDF)</a>
+      </p>
+
+      <div class="cards">
+        <article aria-labelledby="shadow-title">
+          <h2 id="shadow-title">The shadow stick compass</h2>
+          <img class="pic" src="images/find-your-way/shadow-stick-compass-card.png" alt="Bright yellow and blue card showing how mark 1 to mark 2 runs west to east, and the stick sits on the north to south line" width="400" height="566">
+          <p>You can find north and south with a stick, the sun, and a little patience.</p>
+          <ol>
+            <li>Push a straight stick upright into flat, open ground.</li>
+            <li>Mark the tip of its shadow with a stone or a twig.</li>
+            <li>Wait 15 minutes, then mark the new tip of the shadow.</li>
+            <li>The line from mark 1 to mark 2 runs west to east.</li>
+            <li>A line across it, through the stick, runs north to south.</li>
+          </ol>
+          <p><strong>A note for Australia:</strong> at midday the sun is in the north. So the shadow of your stick points south at midday. This works best on a sunny day, on open ground, away from walls and trees that bend the shadow.</p>
+          <h3>Bonus: the Southern Cross</h3>
+          <p>On a clear night, find the Southern Cross. It looks like a small, slightly squashed kite of four bright stars. The long arm of the cross points toward the south of the sky. Follow that line about four and a half times past the foot of the cross. From that point, drop a straight line down to the horizon. That is south. The two bright Pointer stars nearby can help you check. Ask a grown-up to help you look.</p>
+          <h3>Bonus: the watch method</h3>
+          <p>If you have an analog watch (the kind with hands), you can get a rough idea of north. In Australia, point the 12 at the sun. North sits halfway between the 12 and the hour hand. In summer, when the clocks have gone forward, point the 1 at the sun instead of the 12. This is only a rough guide, and it works best when the sun is easy to see. A grown-up should help.</p>
+        </article>
+
+        <article aria-labelledby="food-title">
+          <h2 id="food-title">Food and drink in the wild</h2>
+          <p><strong>Safety first. Always.</strong> This is about staying safe, not about picking plants.</p>
+          <p>Never eat wild plants, berries or mushrooms unless a trusted adult who really knows them says it is safe. Many look friendly and are still poisonous. Some can make you very sick. There is no simple rule like colour or shine that makes a plant safe. If you are not sure, leave it alone.</p>
+          <h3>Pack snacks</h3>
+          <p>The best wild food is the food you brought with you. Pack water and snacks before you go, even for a short walk.</p>
+          <h3>Water comes first</h3>
+          <p>People can last weeks without food, but only days without water. If you have to choose, look after water first.</p>
+          <h3>Find water, then treat it</h3>
+          <p>Good places to start are taps, rain, and clear running streams. Even clear water can hide germs, so treat it before you drink.</p>
+          <p>This page will not tell you which wild plants you can eat. That kind of knowledge takes years, and a mistake can be serious. Mr. Pepo's rule is simple: if a trusted adult who really knows the plants has not said yes, it is a no.</p>
+        </article>
+
+        <article aria-labelledby="water-title">
+          <h2 id="water-title">Making water safe</h2>
+          <p><strong>Fire and boiling are always with an adult. No exceptions.</strong></p>
+          <h3>1. Boil it</h3>
+          <p>With an adult, bring the water to a rolling boil (big bubbles that will not stop) and keep it boiling for at least 1 minute. Then let it cool, still covered. This is the most trusted way on this page.</p>
+          <h3>2. Filter cloudy water first</h3>
+          <p>If the water is cloudy, pour it through a clean cloth into a clean pot or bottle before you treat it. Filtering does not make water safe on its own. It just gets the bits out so boiling or tablets can do a better job.</p>
+          <h3>3. Purification tablets</h3>
+          <p>Some family first aid kits include water purification tablets. Use them only with a grown-up, and follow the packet exactly. The packet knows the wait time and the number of tablets for your bottle.</p>
+          <h3>4. The sun method, as a backup</h3>
+          <p>If you cannot boil water or use tablets, a clear PET plastic bottle filled with clear water and laid on its side in full sun for 6 hours or more can help (this is sometimes called SODIS). It is a backup, not the first choice. Use a clear bottle, not a cloudy or coloured one. A grown-up should help.</p>
+        </article>
+
+        <article class="games" aria-labelledby="games-title" style="background:#FAECCD;grid-column:1/-1">
+          <h2 id="games-title">Survival skills as games</h2>
+          <p>Play them in the garden, on a walk, or at home. A grown-up should be with you.</p>
+          <ul class="game-grid">
+            <li>
+              <h3>Shadow Stick Race</h3>
+              <p>In teams, set up a shadow stick compass. The first team to mark west, east, north and south correctly wins. No running with sticks.</p>
+            </li>
+            <li>
+              <h3>Compass Treasure Hunt</h3>
+              <p>Hide a small prize, then give clues with north, south, east and west. Use your shadow stick compass, not a phone.</p>
+            </li>
+            <li>
+              <h3>Pack the Bag</h3>
+              <p>What goes in a family emergency kit? Water, a torch, batteries, first aid, snacks and a whistle. Lay out real or paper items and race to pack a sensible bag.</p>
+            </li>
+            <li>
+              <h3>Whistle Code</h3>
+              <p>Practise a simple rule: three short blasts means help. One blast can mean "I am here." Keep it a game, and never pretend in a real emergency.</p>
+            </li>
+            <li>
+              <h3>Stay Put and Hug a Tree</h3>
+              <p>If you are ever lost, stay where you are and make yourself seen and heard. Practice: pick a tree, stay by it, and wave or whistle so the grown-up can find you.</p>
+            </li>
+            <li>
+              <h3>Spot the Landmark</h3>
+              <p>On a walk, look back often. Remember a big tree, a gate, a hill or a painted fence. At the end, see how many landmarks you can name in order.</p>
+            </li>
+            <li>
+              <h3>Power Out Night</h3>
+              <p>Pick one evening to use torches and board games instead of the big lights and screens. Talk about what you would do if the power went out for real.</p>
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <section class="safety" aria-labelledby="safety-title">
+        <h2 id="safety-title">Grown-ups, please read this</h2>
+        <p>These activities are for families to do together. Kids should not try them alone.</p>
+        <ul>
+          <li>Stay with children the whole time. Fire, boiling water, and open country all need an adult in charge.</li>
+          <li>The shadow stick, watch method and Southern Cross give a useful idea of direction. They are not a replacement for a real plan, a map, or calling for help.</li>
+          <li>Never let children taste wild plants, berries or mushrooms as a guessing game.</li>
+          <li>A whistle, a torch, water and a simple meeting place make any family walk safer.</li>
+        </ul>
+        <p class="emergency">000</p>
+        <p><strong>In an emergency in Australia, call 000.</strong> This number is free. You can call it from a mobile even if you have no credit. Ask for Police, Fire or Ambulance. Tell them where you are, what has happened, and how many people need help. If you can, stay where you are until help arrives.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="index.html#printables">Free printables</a>
+        <a href="index.html#learn-at-home">Learn &amp; Make</a>
+        <a href="free-board-games.html">Board games</a>
+        <a href="index.html#free-stories">Free stories</a>
+        <a href="summer-trip/">Summer Trip Vlog</a>
+        <a href="neurodiversity.html">Neurodiverse Hub</a>
+      </nav>
+      <p class="mark">Pepo Studios · pepostudios.au</p>
+      <p><a href="mailto:mr.pepo.au@gmail.com">mr.pepo.au@gmail.com</a></p>
+      <p>© 2026 Pepo Studios</p>
+    </div>
+  </footer>
+  <script src="https://pepostudios.au/assets/pepo-helper.js"></script>
+  <script src="assets/pepo-i18n.js"></script>
+</body>
+</html>
