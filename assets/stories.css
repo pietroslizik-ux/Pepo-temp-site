@@ -5,6 +5,10 @@
 html,body{margin:0}
 body{background:var(--cream);color:var(--text);font-family:var(--sans);line-height:1.6}
 html[lang=zh] body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Serif CJK SC",var(--sans)}
+html[lang=hi] body,html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] .blurb,html[lang=hi] .page-text,html[lang=hi] .about,html[lang=hi] .support-line,html[lang=hi] .nav-links,html[lang=hi] .lang-picker{font-family:"Noto Sans Devanagari",var(--sans)}
+html[lang=bn] body,html[lang=bn] h1,html[lang=bn] h2,html[lang=bn] .blurb,html[lang=bn] .page-text,html[lang=bn] .about,html[lang=bn] .support-line,html[lang=bn] .nav-links,html[lang=bn] .lang-picker{font-family:"Noto Sans Bengali",var(--sans)}
+html[lang=ta] body,html[lang=ta] h1,html[lang=ta] h2,html[lang=ta] .blurb,html[lang=ta] .page-text,html[lang=ta] .about,html[lang=ta] .support-line,html[lang=ta] .nav-links,html[lang=ta] .lang-picker{font-family:"Noto Sans Tamil",var(--sans)}
+html[lang=hi] .kicker,html[lang=bn] .kicker,html[lang=ta] .kicker{text-transform:none;letter-spacing:0}
 .wrap{width:min(1000px,calc(100% - 32px));margin:0 auto}
 .site-nav{position:sticky;top:0;z-index:20;background:var(--yellow);border-bottom:3px solid var(--brown)}
 .site-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;min-height:64px;padding:8px 0}
