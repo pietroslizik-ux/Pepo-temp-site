@@ -10,7 +10,7 @@ html[lang=bn] body,html[lang=bn] h1,html[lang=bn] h2,html[lang=bn] .blurb,html[l
 html[lang=ta] body,html[lang=ta] h1,html[lang=ta] h2,html[lang=ta] .blurb,html[lang=ta] .page-text,html[lang=ta] .about,html[lang=ta] .support-line,html[lang=ta] .nav-links,html[lang=ta] .lang-picker{font-family:"Noto Sans Tamil",var(--sans)}
 html[lang=hi] .kicker,html[lang=bn] .kicker,html[lang=ta] .kicker{text-transform:none;letter-spacing:0}
 .wrap{width:min(1000px,calc(100% - 32px));margin:0 auto}
-.site-nav{position:sticky;top:0;z-index:20;background:var(--yellow);border-bottom:3px solid var(--brown)}
+.site-nav{position:sticky;top:0;z-index:20;background:var(--yellow);border-bottom:3px solid var(--brown)}.site-nav:has(details[open]){z-index:80}
 .site-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;min-height:64px;padding:8px 0}
 .brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none}
 .brand span{font-family:var(--title);font-size:1.5rem;line-height:1}
