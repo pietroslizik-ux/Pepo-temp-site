@@ -310,10 +310,10 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       .note { padding-right: 8rem; }
     }
         @media (max-width: 800px) {
-      .hero, .note, .cards, .game-grid { grid-template-columns: 1fr; }
-      .hero-pepo { width: 170px; max-width: 45vw; height: auto; }
-      .hero { justify-items: start; }
-      .note img { max-height: 220px; }
+      .hero { grid-template-columns: minmax(0, 1fr) 110px; align-items: start; }
+      .hero-pepo { width: 110px; max-width: 110px; height: auto; }
+      .note, .cards, .game-grid { grid-template-columns: 1fr; }
+      .note img { max-height: 200px; }
     }
   </style>
 </head>
