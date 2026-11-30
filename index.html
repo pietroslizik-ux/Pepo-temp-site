@@ -3491,6 +3491,74 @@
       .summer-trip-home-card img { height: 150px; }
     }
 
+
+    .country-learning-home {
+      margin: 0;
+      padding: 0 16px 16px;
+      scroll-margin-top: 11rem;
+      background: #e4efe6;
+      color: #46321F;
+    }
+    .country-learning-home-card {
+      display: grid;
+      grid-template-columns: minmax(160px, 340px) minmax(0, 1fr);
+      gap: 16px 22px;
+      align-items: start;
+      width: min(1100px, 100%);
+      margin: 0 auto;
+      padding: 16px;
+      background: #FDF8EE;
+      color: #46321F;
+      border: 3px solid #8C5F3C;
+      border-radius: 20px;
+      box-shadow: 0 4px 0 #8C5F3C;
+    }
+    .country-learning-home figure { margin: 0; }
+    .country-learning-home img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      border: 2px solid #8C5F3C;
+      background: #FAECCD;
+    }
+    .country-learning-home figcaption {
+      margin: 8px 0 0;
+      color: #8C5F3C;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+    .country-learning-home h2 {
+      margin: 0 0 12px;
+      color: #8C5F3C;
+      font-family: var(--title);
+      font-weight: 400;
+      font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+      line-height: 1.2;
+    }
+    .country-learning-home p {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      line-height: 1.55;
+      font-weight: 700;
+    }
+    .country-learning-home .country-learning-sign {
+      margin: 16px 0 0;
+      padding: 8px 14px;
+      background: #FAECCD;
+      color: #8C5F3C;
+      font-family: var(--hand);
+      font-weight: 700;
+      font-size: 1.15rem;
+      line-height: 1.2;
+      text-align: right;
+      border: 2px solid #F5C85A;
+      border-radius: 999px;
+    }
+    @media (max-width: 700px) {
+      .country-learning-home-card { grid-template-columns: 1fr; }
+    }
+
     .future-transport-home,
     #pepo-camper {
       scroll-margin-top: 11rem;
@@ -4714,6 +4782,25 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
           <p>December 2026 to February 2027 — a big adventure around Australia with Sakura and little Howie. Come along for the ride.</p>
         </div>
       </a>
+    </section>
+
+    <section class="country-learning-home" id="learning-from-country" aria-labelledby="learning-from-country-title">
+      <div class="country-learning-home-card">
+        <figure>
+          <img src="images/learning-from-country/final-fire-illustration-undercut-pepo-marshmallow-sakura.jpg" width="1152" height="864" alt="Illustration: Mr. Pepo and his dog Sakura sitting around a campfire at dusk on red earth with two people seen from behind, ranges and gum trees in the distance" loading="lazy" decoding="async">
+          <figcaption>Illustration</figcaption>
+        </figure>
+        <div>
+          <h2 id="learning-from-country-title">Learning from Country</h2>
+          <p>In early December I'm driving to South Australia with my dog Sakura.</p>
+          <p>I'm hoping to spend time with Aboriginal Traditional Owners, if they welcome me, sitting around the fire and learning bushcraft and survival skills: making fire, making tools, hunting and gathering. I'd like it to go both ways, with each of us teaching the other what we know.</p>
+          <p>I grew up in Central Europe with very little. Making things with my hands is how I learned to get by. Now I want to stack what I know on top of knowledge that has been carried here for thousands of years. I'm going as a guest, to listen first.</p>
+          <p>After that, I'd like to start something like a scout-style program of my own: weekends with Aboriginal communities, and weekdays exploring on my own.</p>
+          <p>I'll also be speaking openly about living situations in Australia, and about how the system supports people like me, or doesn't.</p>
+          <p>And I'll keep sharing my Pepo paper models, because making things with your hands is another kind of intelligence.</p>
+          <p class="country-learning-sign">Pepo Studios · pepostudios.au</p>
+        </div>
+      </div>
     </section>
 
     <section class="future-transport-home" id="future-transport" aria-labelledby="pepo-camper">
