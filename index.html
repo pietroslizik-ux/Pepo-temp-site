@@ -4595,6 +4595,141 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
   .teaser-top .support-btn{flex:1 1 100%}
 }
 </style>
+
+<style id="christmas-cube-baubles-css">
+    #christmas-cube-baubles {
+      --cb-cream: #FDF8EE;
+      --cb-brown: #8C5F3C;
+      --cb-yellow: #F5C85A;
+      --cb-light: #FAECCD;
+      --cb-text: #46321F;
+      background: #FDF8EE;
+      color: #46321F;
+      padding: 48px 0 40px;
+      scroll-margin-top: 110px;
+      border-top: 3px solid #8C5F3C;
+      border-bottom: 3px solid #8C5F3C;
+    }
+    #christmas-cube-baubles .wrap {
+      width: min(1100px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+    #christmas-cube-baubles .section-head {
+      margin-bottom: 26px;
+      text-align: center;
+    }
+    #christmas-cube-baubles h2 {
+      margin: 0;
+      font-family: "Pacifico", "Segoe Script", "Comic Sans MS", cursive;
+      font-weight: 400;
+      font-size: clamp(2rem, 4vw, 2.6rem);
+      line-height: 1.2;
+      color: #8C5F3C;
+    }
+    #christmas-cube-baubles .cube-baubles-lead {
+      margin: 12px auto 0;
+      max-width: 36rem;
+      font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      font-weight: 700;
+      font-size: 1.25rem;
+      line-height: 1.45;
+      color: #46321F;
+    }
+    #christmas-cube-baubles .cube-baubles-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: stretch;
+      margin: 0;
+      padding: 0;
+    }
+    #christmas-cube-baubles .cube-baubles-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 16px 16px 18px;
+      background: #FAECCD;
+      border: 3px solid #8C5F3C;
+      border-radius: 18px;
+      box-shadow: 0 6px 0 #8C5F3C;
+    }
+    #christmas-cube-baubles .cube-baubles-pic {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      margin: 0 0 14px;
+      overflow: hidden;
+      background: #FDF8EE;
+      border: 2px solid #8C5F3C;
+      border-radius: 12px;
+    }
+    #christmas-cube-baubles .cube-baubles-pic img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+    #christmas-cube-baubles .cube-baubles-card h3 {
+      margin: 0 0 12px;
+      font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: #46321F;
+    }
+    #christmas-cube-baubles a.cube-baubles-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 16px;
+      background: #F5C85A;
+      color: #46321F;
+      font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-decoration: none;
+      border: 3px solid #8C5F3C;
+      border-radius: 999px;
+      box-shadow: 0 4px 0 #8C5F3C;
+    }
+    #christmas-cube-baubles a.cube-baubles-btn:hover,
+    #christmas-cube-baubles a.cube-baubles-btn:focus-visible {
+      background: #FAECCD;
+    }
+    #christmas-cube-baubles a.cube-baubles-btn:focus-visible {
+      outline: 3px solid #46321F;
+      outline-offset: 3px;
+    }
+    #christmas-cube-baubles .cube-baubles-sign {
+      margin: 22px 0 0;
+      text-align: center;
+      font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #8C5F3C;
+    }
+    @media (max-width: 700px) {
+      #christmas-cube-baubles {
+        padding: 36px 0 32px;
+      }
+      #christmas-cube-baubles .wrap {
+        width: min(1100px, calc(100% - 28px));
+      }
+      #christmas-cube-baubles .cube-baubles-cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      #christmas-cube-baubles .cube-baubles-pic {
+        aspect-ratio: 4 / 3;
+      }
+    }
+</style>
+
 </head>
 <body id="top">
   <aside class="teaser-top" aria-label="Coming soon">
@@ -6096,6 +6231,33 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       <p>They are free in the shop, and you can print them at home, including on A5 paper.</p>
       <p><a class="flyer-like" href="https://payhip.com/PepoStudios" target="_blank" rel="noopener">Get pop-up cards in the free shop</a></p>
     </section>
+
+<section class="cube-baubles" id="christmas-cube-baubles" aria-labelledby="christmas-cube-baubles-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="christmas-cube-baubles-title">Christmas Cube Baubles</h2>
+          <p class="cube-baubles-lead">Six little paper cube baubles to print, cut, fold and hang. Coloured set and colour-in set. Free.</p>
+        </div>
+        <div class="cube-baubles-cards">
+          <article class="cube-baubles-card">
+            <div class="cube-baubles-pic">
+              <img src="images/christmas-cube-baubles/CUBE_Nets-40mm_T1-mockup.png" width="1676" height="1290" alt="Six colourful folded paper cube Christmas baubles with gold caps and red hanging loops: swirl, candy stripes, spots, snowflakes, zigzags and stars">
+            </div>
+            <h3>Coloured set</h3>
+            <a class="cube-baubles-btn" href="https://payhip.com/b/23drQ" target="_blank" rel="noopener">Get the coloured set free</a>
+          </article>
+          <article class="cube-baubles-card">
+            <div class="cube-baubles-pic">
+              <img src="images/christmas-cube-baubles/CUBE_Nets-40mm_Outline_T1-page1.png" width="1489" height="2105" alt="Colour-in outline of two paper cube bauble nets on an A4 sheet, ready to colour, cut, fold and hang">
+            </div>
+            <h3>Colour-in set</h3>
+            <a class="cube-baubles-btn" href="https://payhip.com/b/j8QlY" target="_blank" rel="noopener">Get the colour-in set free</a>
+          </article>
+        </div>
+        <p class="cube-baubles-sign">Pepo Studios · pepostudios.au</p>
+      </div>
+    </section>
+
 <section class="printables" id="printables" aria-labelledby="printables-title">
       <div class="wrap">
         <div class="section-head">
