@@ -4596,54 +4596,49 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
 }
 </style>
 
-<style id="christmas-cube-baubles-css">
-    #christmas-cube-baubles {
-      --cb-cream: #FDF8EE;
-      --cb-brown: #8C5F3C;
-      --cb-yellow: #F5C85A;
-      --cb-light: #FAECCD;
-      --cb-text: #46321F;
+<style id="christmas-decorations-css">
+    #christmas-decorations {
       background: #FDF8EE;
       color: #46321F;
-      padding: 48px 0 40px;
+      padding: 48px 0 44px;
       scroll-margin-top: 110px;
       border-top: 3px solid #8C5F3C;
       border-bottom: 3px solid #8C5F3C;
     }
-    #christmas-cube-baubles .wrap {
+    #christmas-decorations .wrap {
       width: min(1100px, calc(100% - 40px));
       margin: 0 auto;
     }
-    #christmas-cube-baubles .section-head {
-      margin-bottom: 26px;
+    #christmas-decorations .section-head {
+      margin-bottom: 28px;
       text-align: center;
     }
-    #christmas-cube-baubles h2 {
+    #christmas-decorations h2 {
       margin: 0;
       font-family: "Pacifico", "Segoe Script", "Comic Sans MS", cursive;
       font-weight: 400;
-      font-size: clamp(2rem, 4vw, 2.6rem);
+      font-size: clamp(2.1rem, 4.6vw, 3rem);
       line-height: 1.2;
       color: #8C5F3C;
     }
-    #christmas-cube-baubles .cube-baubles-lead {
+    #christmas-decorations .christmas-decorations-lead {
       margin: 12px auto 0;
-      max-width: 36rem;
+      max-width: 38rem;
       font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
       font-weight: 700;
-      font-size: 1.25rem;
-      line-height: 1.45;
+      font-size: 1.3rem;
+      line-height: 1.4;
       color: #46321F;
     }
-    #christmas-cube-baubles .cube-baubles-cards {
+    #christmas-decorations .christmas-decorations-cards {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 22px;
       align-items: stretch;
       margin: 0;
       padding: 0;
     }
-    #christmas-cube-baubles .cube-baubles-card {
+    #christmas-decorations .christmas-card {
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -4654,7 +4649,7 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       border-radius: 18px;
       box-shadow: 0 6px 0 #8C5F3C;
     }
-    #christmas-cube-baubles .cube-baubles-pic {
+    #christmas-decorations .christmas-card-pic {
       display: flex;
       align-items: center;
       justify-content: center;
@@ -4666,65 +4661,100 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       border: 2px solid #8C5F3C;
       border-radius: 12px;
     }
-    #christmas-cube-baubles .cube-baubles-pic img {
+    #christmas-decorations .christmas-card-pic img {
       display: block;
       width: 100%;
       height: 100%;
       object-fit: contain;
       object-position: center;
     }
-    #christmas-cube-baubles .cube-baubles-card h3 {
-      margin: 0 0 12px;
+    #christmas-decorations .christmas-card-pic.is-empty {
+      border-style: dashed;
+      background: #FDF8EE;
+    }
+    #christmas-decorations .christmas-card h3 {
+      margin: 0 0 8px;
       font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
       font-weight: 700;
       font-size: 1.25rem;
+      line-height: 1.25;
       color: #46321F;
     }
-    #christmas-cube-baubles a.cube-baubles-btn {
+    #christmas-decorations .christmas-card-note {
+      margin: 0 0 14px;
+      font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1.35;
+      color: #46321F;
+    }
+    #christmas-decorations .christmas-card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+      margin-top: auto;
+    }
+    #christmas-decorations a.christmas-card-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       width: 100%;
       min-height: 48px;
-      padding: 10px 16px;
+      padding: 10px 14px;
       background: #F5C85A;
       color: #46321F;
       font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
       font-weight: 800;
-      font-size: 1.05rem;
+      font-size: 1rem;
       text-decoration: none;
       border: 3px solid #8C5F3C;
       border-radius: 999px;
       box-shadow: 0 4px 0 #8C5F3C;
     }
-    #christmas-cube-baubles a.cube-baubles-btn:hover,
-    #christmas-cube-baubles a.cube-baubles-btn:focus-visible {
-      background: #FAECCD;
+    #christmas-decorations a.christmas-card-btn:hover,
+    #christmas-decorations a.christmas-card-btn:focus-visible {
+      background: #FDF8EE;
     }
-    #christmas-cube-baubles a.cube-baubles-btn:focus-visible {
+    #christmas-decorations a.christmas-card-btn:focus-visible {
       outline: 3px solid #46321F;
       outline-offset: 3px;
     }
-    #christmas-cube-baubles .cube-baubles-sign {
-      margin: 22px 0 0;
+    #christmas-decorations .christmas-coming-soon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 14px;
+      background: #FDF8EE;
+      color: #8C5F3C;
+      font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      border: 3px dashed #8C5F3C;
+      border-radius: 999px;
+    }
+    #christmas-decorations .christmas-decorations-sign {
+      margin: 24px 0 0;
       text-align: center;
       font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
       font-weight: 700;
       font-size: 1.05rem;
       color: #8C5F3C;
     }
-    @media (max-width: 700px) {
-      #christmas-cube-baubles {
+    @media (max-width: 800px) {
+      #christmas-decorations {
         padding: 36px 0 32px;
       }
-      #christmas-cube-baubles .wrap {
+      #christmas-decorations .wrap {
         width: min(1100px, calc(100% - 28px));
       }
-      #christmas-cube-baubles .cube-baubles-cards {
+      #christmas-decorations .christmas-decorations-cards {
         grid-template-columns: 1fr;
         gap: 18px;
       }
-      #christmas-cube-baubles .cube-baubles-pic {
+      #christmas-decorations .christmas-card-pic {
         aspect-ratio: 4 / 3;
       }
     }
@@ -4825,6 +4855,49 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
           </a>
         </li>
       </ul>
+    </div>
+  </section>
+
+
+<section class="christmas-decorations" id="christmas-decorations" aria-labelledby="christmas-decorations-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="christmas-decorations-title">Christmas decorations</h2>
+        <p class="christmas-decorations-lead">Print, cut, fold and hang. Free paper decorations from Pepo Studios.</p>
+      </div>
+      <div class="christmas-decorations-cards">
+        <article class="christmas-card">
+          <div class="christmas-card-pic">
+            <img src="images/christmas-cube-baubles/CUBE_Nets-40mm_T1-mockup.png" width="1676" height="1290" alt="Six colourful folded paper cube Christmas baubles with gold caps and red hanging loops">
+          </div>
+          <h3>Christmas Cube Baubles</h3>
+          <p class="christmas-card-note">Six little paper cube baubles to print, cut, fold and hang. Coloured set and colour-in set. Free.</p>
+          <div class="christmas-card-actions">
+            <a class="christmas-card-btn" href="https://payhip.com/b/23drQ" target="_blank" rel="noopener">Get the coloured set free</a>
+            <a class="christmas-card-btn" href="https://payhip.com/b/j8QlY" target="_blank" rel="noopener">Get the colour-in set free</a>
+          </div>
+        </article>
+        <article class="christmas-card">
+          <div class="christmas-card-pic">
+            <img src="images/christmas-decorations/square-ornaments-6-coloured.jpg" width="900" height="1273" alt="Six colourful Christmas ornament sheets, including a tree, star, snowflake, gift, candy stripes and a checked design">
+          </div>
+          <h3>Six Christmas ornament sheets</h3>
+          <p class="christmas-card-note">Coloured set and colour-in set. Free.</p>
+          <div class="christmas-card-actions">
+            <a class="christmas-card-btn" href="https://payhip.com/b/N9aEU" target="_blank" rel="noopener">Get the coloured set free</a>
+            <a class="christmas-card-btn" href="https://payhip.com/b/YqBn1" target="_blank" rel="noopener">Get the colour-in set free</a>
+          </div>
+        </article>
+        <article class="christmas-card">
+          <div class="christmas-card-pic is-empty" aria-hidden="true"></div>
+          <h3>Hex-star tree topper</h3>
+          <p class="christmas-card-note">A paper star to sit on top of the tree.</p>
+          <div class="christmas-card-actions">
+            <p class="christmas-coming-soon">Coming soon</p>
+          </div>
+        </article>
+      </div>
+      <p class="christmas-decorations-sign">Pepo Studios · pepostudios.au</p>
     </div>
   </section>
 
@@ -6232,31 +6305,7 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       <p><a class="flyer-like" href="https://payhip.com/PepoStudios" target="_blank" rel="noopener">Get pop-up cards in the free shop</a></p>
     </section>
 
-<section class="cube-baubles" id="christmas-cube-baubles" aria-labelledby="christmas-cube-baubles-title">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 id="christmas-cube-baubles-title">Christmas Cube Baubles</h2>
-          <p class="cube-baubles-lead">Six little paper cube baubles to print, cut, fold and hang. Coloured set and colour-in set. Free.</p>
-        </div>
-        <div class="cube-baubles-cards">
-          <article class="cube-baubles-card">
-            <div class="cube-baubles-pic">
-              <img src="images/christmas-cube-baubles/CUBE_Nets-40mm_T1-mockup.png" width="1676" height="1290" alt="Six colourful folded paper cube Christmas baubles with gold caps and red hanging loops: swirl, candy stripes, spots, snowflakes, zigzags and stars">
-            </div>
-            <h3>Coloured set</h3>
-            <a class="cube-baubles-btn" href="https://payhip.com/b/23drQ" target="_blank" rel="noopener">Get the coloured set free</a>
-          </article>
-          <article class="cube-baubles-card">
-            <div class="cube-baubles-pic">
-              <img src="images/christmas-cube-baubles/CUBE_Nets-40mm_Outline_T1-page1.png" width="1489" height="2105" alt="Colour-in outline of two paper cube bauble nets on an A4 sheet, ready to colour, cut, fold and hang">
-            </div>
-            <h3>Colour-in set</h3>
-            <a class="cube-baubles-btn" href="https://payhip.com/b/j8QlY" target="_blank" rel="noopener">Get the colour-in set free</a>
-          </article>
-        </div>
-        <p class="cube-baubles-sign">Pepo Studios · pepostudios.au</p>
-      </div>
-    </section>
+
 
 <section class="printables" id="printables" aria-labelledby="printables-title">
       <div class="wrap">
