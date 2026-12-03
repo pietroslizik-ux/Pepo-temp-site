@@ -4855,6 +4855,141 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       font-size: 1.05rem;
       color: #8C5F3C;
     }
+
+    #christmas-decorations .xmas-viewer {
+      position: relative;
+    }
+    #christmas-decorations .xmas-viewer-open {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      border-radius: inherit;
+    }
+    #christmas-decorations .xmas-viewer-open:focus-visible {
+      outline: 3px solid #46321F;
+      outline-offset: 3px;
+    }
+    #christmas-decorations .xmas-viewer-hint {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      padding: 6px 12px;
+      background: #F5C85A;
+      color: #46321F;
+      border: 2px solid #8C5F3C;
+      border-radius: 999px;
+      font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+      font-weight: 800;
+      font-size: 0.85rem;
+      line-height: 1.2;
+      pointer-events: none;
+    }
+    #christmas-decorations .xmas-choice {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px;
+      background: rgba(253, 248, 238, 0.96);
+      border-radius: inherit;
+    }
+    #christmas-decorations .xmas-choice[hidden] {
+      display: none;
+    }
+    #christmas-decorations .xmas-choice-label {
+      margin: 0 0 4px;
+      font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      font-weight: 700;
+      font-size: 1.1rem;
+      line-height: 1.3;
+      color: #46321F;
+    }
+    #christmas-decorations .xmas-choice-btn,
+    #christmas-decorations .xmas-choice-cancel,
+    #christmas-decorations .xmas-view-tab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 16rem;
+      min-height: 48px;
+      padding: 10px 14px;
+      background: #F5C85A;
+      color: #46321F;
+      font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      line-height: 1.2;
+      text-decoration: none;
+      border: 3px solid #8C5F3C;
+      border-radius: 999px;
+      box-shadow: 0 4px 0 #8C5F3C;
+      cursor: pointer;
+    }
+    #christmas-decorations .xmas-choice-cancel {
+      max-width: 16rem;
+      min-height: 44px;
+      background: #FDF8EE;
+      box-shadow: 0 3px 0 #8C5F3C;
+    }
+    #christmas-decorations .xmas-choice-btn:hover,
+    #christmas-decorations .xmas-choice-btn:focus-visible,
+    #christmas-decorations .xmas-choice-cancel:hover,
+    #christmas-decorations .xmas-choice-cancel:focus-visible,
+    #christmas-decorations .xmas-view-tab:hover,
+    #christmas-decorations .xmas-view-tab:focus-visible {
+      background: #FDF8EE;
+    }
+    #christmas-decorations .xmas-choice-btn:focus-visible,
+    #christmas-decorations .xmas-choice-cancel:focus-visible,
+    #christmas-decorations .xmas-view-tab:focus-visible {
+      outline: 3px solid #46321F;
+      outline-offset: 3px;
+    }
+    #christmas-decorations .xmas-view-toggle {
+      display: flex;
+      gap: 8px;
+      width: 100%;
+      margin: 0 0 14px;
+    }
+    #christmas-decorations .xmas-view-toggle[hidden] {
+      display: none;
+    }
+    #christmas-decorations .xmas-view-tab {
+      max-width: none;
+      flex: 1;
+      box-shadow: 0 3px 0 #8C5F3C;
+    }
+    #christmas-decorations .xmas-view-tab[aria-selected="true"] {
+      background: #8C5F3C;
+      color: #FDF8EE;
+    }
+    #christmas-decorations .xmas-view-tab[aria-selected="true"]:hover,
+    #christmas-decorations .xmas-view-tab[aria-selected="true"]:focus-visible {
+      background: #46321F;
+      color: #FDF8EE;
+    }
+    #christmas-decorations .xmas-visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
     @media (max-width: 800px) {
       #christmas-decorations {
         padding: 36px 0 32px;
@@ -5014,9 +5149,22 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
             <a class="christmas-card-btn" href="downloads/christmas/Pepo-Globe-Bauble_A4.pdf" download>Download free (A4)</a>
           </div>
         </article>
-        <article class="christmas-card">
-          <div class="christmas-card-pic">
-            <img src="images/christmas-decorations/hex-star-combined-bw.jpg" width="1200" height="822" alt="Finished paper hex-star tree topper beside its black-and-white print sheet">
+        <article class="christmas-card" data-xmas-viewer="hex-star">
+          <div class="christmas-card-pic xmas-viewer">
+            <button type="button" class="xmas-viewer-open" id="hex-star-open" aria-expanded="false" aria-controls="hex-star-choice">
+              <img id="hex-star-view-img" src="images/christmas-decorations/hex-star-combined-bw.jpg" width="1200" height="822" alt="Finished paper hex-star tree topper beside its black-and-white print sheet">
+              <span class="xmas-viewer-hint">Choose 2D or 3D</span>
+            </button>
+            <div class="xmas-choice" id="hex-star-choice" hidden role="dialog" aria-labelledby="hex-star-choice-label">
+              <p class="xmas-choice-label" id="hex-star-choice-label">Choose a view</p>
+              <button type="button" class="xmas-choice-btn" data-view="2d">2D — print sheet</button>
+              <button type="button" class="xmas-choice-btn" data-view="3d">3D — built model</button>
+              <button type="button" class="xmas-choice-cancel">Close</button>
+            </div>
+          </div>
+          <div class="xmas-view-toggle" id="hex-star-toggle" hidden role="tablist" aria-label="Hex-star views">
+            <button type="button" class="xmas-view-tab" role="tab" id="hex-star-tab-2d" data-view="2d" aria-selected="false" aria-controls="hex-star-view-img">2D</button>
+            <button type="button" class="xmas-view-tab" role="tab" id="hex-star-tab-3d" data-view="3d" aria-selected="false" aria-controls="hex-star-view-img">3D</button>
           </div>
           <h3>Hex-star tree topper</h3>
           <p class="christmas-card-note">A 3D paper star to sit on top of the tree. Print, cut, fold and glue. Print at 100%. Free.</p>
@@ -7075,5 +7223,113 @@ document.addEventListener('click', function(e) {
 </script>
 <script data-goatcounter="https://pepostudios.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script src="assets/pepo-i18n.js"></script>
+
+  <script>
+    (function () {
+      var views = {
+        "2d": {
+          src: "images/christmas-decorations/hex-star-tree-topper.png",
+          width: "900",
+          height: "1273",
+          alt: "Black-and-white outline print sheet for a paper hex-star tree topper"
+        },
+        "3d": {
+          src: "images/christmas-decorations/hex-star-built-bw.jpg",
+          width: "1200",
+          height: "1600",
+          alt: "Black-and-white photo of a finished paper hex-star tree topper standing in the sun"
+        }
+      };
+
+      var card = document.querySelector('[data-xmas-viewer="hex-star"]');
+      if (!card) return;
+
+      var openBtn = card.querySelector(".xmas-viewer-open");
+      var choice = card.querySelector(".xmas-choice");
+      var hint = card.querySelector(".xmas-viewer-hint");
+      var toggle = card.querySelector(".xmas-view-toggle");
+      var img = card.querySelector("#hex-star-view-img");
+      var lastFocus = null;
+
+      function showChoice() {
+        lastFocus = document.activeElement;
+        choice.hidden = false;
+        openBtn.setAttribute("aria-expanded", "true");
+        var first = choice.querySelector(".xmas-choice-btn");
+        if (first) first.focus();
+      }
+
+      function hideChoice() {
+        if (choice.hidden) return;
+        choice.hidden = true;
+        openBtn.setAttribute("aria-expanded", "false");
+        (lastFocus || openBtn).focus();
+      }
+
+      function setView(name) {
+        var view = views[name];
+        if (!view) return;
+        img.src = view.src;
+        img.setAttribute("width", view.width);
+        img.setAttribute("height", view.height);
+        img.alt = view.alt;
+        if (hint) hint.hidden = true;
+        toggle.hidden = false;
+        toggle.querySelectorAll(".xmas-view-tab").forEach(function (tab) {
+          var on = tab.getAttribute("data-view") === name;
+          tab.setAttribute("aria-selected", on ? "true" : "false");
+          tab.tabIndex = on ? 0 : -1;
+        });
+        hideChoice();
+        openBtn.setAttribute("aria-expanded", "false");
+      }
+
+      openBtn.addEventListener("click", function () {
+        if (!choice.hidden) {
+          hideChoice();
+          return;
+        }
+        showChoice();
+      });
+
+      choice.addEventListener("click", function (event) {
+        var btn = event.target.closest("[data-view], .xmas-choice-cancel");
+        if (!btn || !choice.contains(btn)) return;
+        if (btn.classList.contains("xmas-choice-cancel")) {
+          hideChoice();
+          return;
+        }
+        setView(btn.getAttribute("data-view"));
+      });
+
+      toggle.addEventListener("click", function (event) {
+        var tab = event.target.closest(".xmas-view-tab");
+        if (!tab) return;
+        setView(tab.getAttribute("data-view"));
+      });
+
+      toggle.addEventListener("keydown", function (event) {
+        var tabs = Array.prototype.slice.call(toggle.querySelectorAll(".xmas-view-tab"));
+        var current = tabs.indexOf(document.activeElement);
+        if (current < 0) return;
+        var next = -1;
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") next = (current + 1) % tabs.length;
+        if (event.key === "ArrowLeft" || event.key === "ArrowUp") next = (current - 1 + tabs.length) % tabs.length;
+        if (event.key === "Home") next = 0;
+        if (event.key === "End") next = tabs.length - 1;
+        if (next < 0) return;
+        event.preventDefault();
+        tabs[next].focus();
+        setView(tabs[next].getAttribute("data-view"));
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && !choice.hidden) {
+          event.preventDefault();
+          hideChoice();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
