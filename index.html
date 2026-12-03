@@ -4759,23 +4759,93 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       border: 3px dashed #8C5F3C;
       border-radius: 999px;
     }
-    #christmas-decorations .christmas-stencils-link {
-      margin: 22px 0 0;
-      text-align: center;
-      font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
-      font-weight: 700;
-      font-size: 1.1rem;
-      line-height: 1.4;
+    #christmas-decorations .christmas-stencils {
+      margin: 36px 0 0;
     }
-    #christmas-decorations .christmas-stencils-link a {
+    #christmas-decorations .christmas-stencils h2 {
+      margin: 0 0 22px;
+      text-align: center;
+      font-family: "Pacifico", "Segoe Script", "Comic Sans MS", cursive;
+      font-weight: 400;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.2;
       color: #8C5F3C;
     }
-    #christmas-decorations .christmas-stencils-link a:hover {
+    #christmas-decorations .christmas-stencil-sets {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      align-items: stretch;
+      margin: 0;
+    }
+    #christmas-decorations .stencil-set-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 16px 16px 18px;
+      background: #FAECCD;
+      border: 3px solid #8C5F3C;
+      border-radius: 18px;
+      box-shadow: 0 6px 0 #8C5F3C;
+    }
+    #christmas-decorations .stencil-set-card h3 {
+      margin: 0 0 14px;
+      font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      line-height: 1.25;
       color: #46321F;
     }
-    #christmas-decorations .christmas-stencils-link a:focus-visible {
+    #christmas-decorations .stencil-set-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      background: #FDF8EE;
+      border: 2px solid #8C5F3C;
+      border-radius: 12px;
+    }
+    #christmas-decorations .stencil-downloads {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+      margin-top: 16px;
+    }
+    #christmas-decorations a.stencil-size-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 14px;
+      background: #F5C85A;
+      color: #46321F;
+      font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      text-decoration: none;
+      border: 3px solid #8C5F3C;
+      border-radius: 999px;
+      box-shadow: 0 4px 0 #8C5F3C;
+    }
+    #christmas-decorations a.stencil-size-btn:hover,
+    #christmas-decorations a.stencil-size-btn:focus-visible {
+      background: #FDF8EE;
+    }
+    #christmas-decorations a.stencil-size-btn:focus-visible {
       outline: 3px solid #46321F;
       outline-offset: 3px;
+    }
+    #christmas-decorations .stencil-a6-warn {
+      margin: 0;
+      font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      font-weight: 700;
+      font-size: 0.98rem;
+      line-height: 1.35;
+      color: #46321F;
     }
     #christmas-decorations .christmas-decorations-sign {
       margin: 24px 0 0;
@@ -4798,6 +4868,10 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       }
       #christmas-decorations .christmas-card-pic {
         aspect-ratio: 4 / 3;
+      }
+      #christmas-decorations .christmas-stencil-sets {
+        grid-template-columns: 1fr;
+        gap: 18px;
       }
     }
 </style>
@@ -4939,7 +5013,31 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
           </div>
         </article>
       </div>
-      <p class="christmas-stencils-link"><a href="stencils.html">Christmas window spray stencils (A4, A5, A6)</a></p>
+      <section class="christmas-stencils" id="christmas-window-stencils" aria-labelledby="christmas-stencils-title">
+        <h2 id="christmas-stencils-title">Christmas Window Spray Stencils</h2>
+        <div class="christmas-stencil-sets">
+          <article class="stencil-set-card" aria-labelledby="set-17-title">
+            <h3 id="set-17-title">Set of 17</h3>
+            <img src="images/stencils/PAYHIP_Xmas-Stencils-17_Cover_T1.png" width="1280" height="1280" alt="Christmas Window Spray Stencils, Set of 17, shown as white spray designs on a window">
+            <div class="stencil-downloads">
+              <a class="stencil-size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-17_A4.pdf" download>A4</a>
+              <a class="stencil-size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-17_A5.pdf" download>A5</a>
+              <a class="stencil-size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-17_A6.pdf" download>A6</a>
+              <p class="stencil-a6-warn">A6 size: bridges are thin, cut slowly with a sharp craft knife.</p>
+            </div>
+          </article>
+          <article class="stencil-set-card" aria-labelledby="set-u-title">
+            <h3 id="set-u-title">U1 to U15</h3>
+            <img src="images/stencils/PAYHIP_Xmas-Stencils-U1-U15_Cover_T1.png" width="1280" height="1280" alt="Christmas Window Spray Stencils, U1 to U15, including a koala, kangaroo, wreath, mistletoe, Merry Christmas lettering and candles on a shop window">
+            <div class="stencil-downloads">
+              <a class="stencil-size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-U1-U15_A4.pdf" download>A4</a>
+              <a class="stencil-size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-U1-U15_A5.pdf" download>A5</a>
+              <a class="stencil-size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-U1-U15_A6.pdf" download>A6</a>
+              <p class="stencil-a6-warn">A6 size: bridges are thin, cut slowly with a sharp craft knife.</p>
+            </div>
+          </article>
+        </div>
+      </section>
       <p class="christmas-decorations-sign">Pepo Studios · pepostudios.au</p>
     </div>
   </section>
