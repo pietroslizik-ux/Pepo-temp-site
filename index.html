@@ -3374,6 +3374,30 @@
     .shop-note-button:hover { background: #F5C85A; color: #46321F; }
     .shop-note-button:focus-visible { outline: 3px solid #8C5F3C; outline-offset: 3px; }
 
+    .payid-block {
+      margin: 18px 0 0;
+      padding: 14px 16px 16px;
+      background: #FAECCD;
+      border: 2px solid #8C5F3C;
+      border-radius: 14px;
+    }
+    .payid-block h3 {
+      margin: 0 0 10px;
+      color: #8C5F3C;
+      font-family: var(--title);
+      font-weight: 400;
+      font-size: 1.45rem;
+      line-height: 1.2;
+    }
+    .payid-block p { margin: 0 0 10px; }
+    .payid-block p:last-of-type { margin-bottom: 0; }
+    .payid-block .payid-detail { font-weight: 800; }
+    .shop-note .pay-what {
+      margin: 0 0 14px;
+      font-weight: 700;
+    }
+
+
     .shop-note .shop-note-poll {
       margin: 16px 0 8px;
       padding-top: 12px;
@@ -4735,6 +4759,24 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
       border: 3px dashed #8C5F3C;
       border-radius: 999px;
     }
+    #christmas-decorations .christmas-stencils-link {
+      margin: 22px 0 0;
+      text-align: center;
+      font-family: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      font-weight: 700;
+      font-size: 1.1rem;
+      line-height: 1.4;
+    }
+    #christmas-decorations .christmas-stencils-link a {
+      color: #8C5F3C;
+    }
+    #christmas-decorations .christmas-stencils-link a:hover {
+      color: #46321F;
+    }
+    #christmas-decorations .christmas-stencils-link a:focus-visible {
+      outline: 3px solid #46321F;
+      outline-offset: 3px;
+    }
     #christmas-decorations .christmas-decorations-sign {
       margin: 24px 0 0;
       text-align: center;
@@ -4897,6 +4939,7 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
           </div>
         </article>
       </div>
+      <p class="christmas-stencils-link"><a href="stencils.html">Christmas window spray stencils (A4, A5, A6)</a></p>
       <p class="christmas-decorations-sign">Pepo Studios · pepostudios.au</p>
     </div>
   </section>
@@ -5523,7 +5566,15 @@ html[lang=ta] body,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] p,html[lang=t
           <figure class="side-pic"><img src="images/workshop.jpg" alt="The Pepo Studios workshop desk, with the I support Mr. Pepo flyer" width="1200" height="900" loading="lazy" decoding="async"></figure>
           <h2 id="shop-note-title">Enjoying Mr. Pepo?</h2>
           <p>Every story here is free, and it always will be. If Mr. Pepo has brought a smile to your family, you can support what it's worth by picking up a book in our shop. You choose the price.</p>
+          <p class="pay-what">Pay what you want if you want. There's no upper limit.</p>
           <a class="shop-note-button" href="https://payhip.com/PepoStudios" target="_blank" rel="noopener">Visit the Pepo Studios shop</a>
+          <div class="payid-block" id="payid">
+            <h3>Support Pepo Studios by PayID</h3>
+            <p class="payid-detail">PayID (email): mr.pepo.au@gmail.com</p>
+            <p class="payid-detail">Name: Peter Slizik</p>
+            <p>In Australia? Use this PayID in your banking app. Your bank shows the name before you send. If it doesn't match, please don't send.</p>
+            <p>Outside Australia? PayID works only with Australian banks. Please use the Payhip shop button to pay by card or PayPal.</p>
+          </div>
           <p class="shop-note-poll">Quick question: would you like printed Mr. Pepo books?</p>
           <div class="shop-note-poll-actions">
             <a href="mailto:mr.pepo.au@gmail.com?subject=Mr.%20Pepo%20poll%3A%20Printed%20please">Yes, printed please</a>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christmas Window Spray Stencils | Pepo Studios</title>
+  <meta name="description" content="Christmas window spray stencils from Pepo Studios. Pay what you want if you want. There's no upper limit. Print at A4, A5 or A6.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 140'%3E%3Ctext x='64' y='86' text-anchor='middle' font-size='72' font-family='Pacifico, serif' fill='%2346321F'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&amp;family=Pacifico&amp;family=Nunito:wght@400;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/pepo-mark.css">
+  <style>
+    :root {
+      --cream: #FDF8EE;
+      --brown: #8C5F3C;
+      --yellow: #F5C85A;
+      --light: #FAECCD;
+      --ink: #46321F;
+      --title: "Pacifico", "Segoe Script", "Comic Sans MS", cursive;
+      --hand: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+      --sans: "Nunito", "Trebuchet MS", "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: var(--cream);
+      color: var(--ink);
+    }
+    body {
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      line-height: 1.55;
+    }
+    a { color: var(--brown); }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--brown);
+      outline-offset: 3px;
+    }
+    .wrap { width: min(980px, calc(100% - 32px)); margin: 0 auto; }
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--yellow);
+      border-bottom: 3px solid var(--brown);
+    }
+    .site-nav .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 18px;
+      min-height: 70px;
+      padding: 8px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      flex: 0 0 auto;
+    }
+    .brand span {
+      font-family: var(--title);
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+    .brand svg { width: 42px; height: auto; display: block; }
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+      min-height: 48px;
+      padding: 8px 6px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+    .hero {
+      padding: 40px 0 12px;
+      text-align: center;
+    }
+    .hero h1 {
+      margin: 0;
+      font-family: var(--title);
+      font-weight: 400;
+      font-size: clamp(2.1rem, 5vw, 3.1rem);
+      line-height: 1.2;
+      color: var(--brown);
+    }
+    .lead {
+      margin: 14px auto 0;
+      max-width: 28rem;
+      font-family: var(--hand);
+      font-weight: 700;
+      font-size: 1.35rem;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+    .sets {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      padding: 28px 0 12px;
+    }
+    .set-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 18px 18px 22px;
+      background: var(--light);
+      border: 3px solid var(--brown);
+      border-radius: 18px;
+      box-shadow: 0 6px 0 var(--brown);
+    }
+    .set-card h2 {
+      margin: 0 0 14px;
+      font-family: var(--sans);
+      font-weight: 800;
+      font-size: 1.45rem;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .set-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      background: var(--cream);
+      border: 2px solid var(--brown);
+      border-radius: 12px;
+    }
+    .downloads {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+      margin-top: 16px;
+    }
+    a.size-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 14px;
+      background: var(--yellow);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-weight: 800;
+      font-size: 1rem;
+      text-decoration: none;
+      border: 3px solid var(--brown);
+      border-radius: 999px;
+      box-shadow: 0 4px 0 var(--brown);
+    }
+    a.size-btn:hover,
+    a.size-btn:focus-visible {
+      background: var(--cream);
+    }
+    .a6-warn {
+      margin: 0;
+      font-family: var(--hand);
+      font-weight: 700;
+      font-size: 0.98rem;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .support {
+      padding: 16px 0 40px;
+    }
+    .support-box {
+      padding: 22px 22px 24px;
+      background: var(--light);
+      border: 3px solid var(--brown);
+      border-radius: 18px;
+      box-shadow: 0 6px 0 var(--brown);
+    }
+    .support-box > .lead {
+      margin-top: 0;
+      text-align: center;
+    }
+    .support-links {
+      margin: 12px 0 0;
+      text-align: center;
+    }
+    .support-links a { color: var(--brown); font-weight: 800; }
+    .support-links a:hover { color: var(--ink); }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .payid-block {
+      margin: 18px 0 0;
+      padding: 16px 18px 18px;
+      background: var(--cream);
+      border: 2px solid var(--brown);
+      border-radius: 14px;
+    }
+    .payid-block h2 {
+      margin: 0 0 10px;
+      font-family: var(--hand);
+      font-weight: 700;
+      font-size: 1.35rem;
+      line-height: 1.25;
+      color: var(--brown);
+    }
+    .payid-block p { margin: 0 0 10px; }
+    .payid-block p:last-child { margin-bottom: 0; }
+    .payid-detail {
+      font-weight: 800;
+    }
+    a.shop-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      margin-top: 14px;
+      padding: 10px 18px;
+      background: var(--brown);
+      color: var(--cream);
+      font-weight: 800;
+      text-decoration: none;
+      border: 3px solid var(--brown);
+      border-radius: 999px;
+      box-shadow: 0 4px 0 #46321F;
+    }
+    a.shop-btn:hover,
+    a.shop-btn:focus-visible {
+      background: var(--yellow);
+      color: var(--ink);
+    }
+    .site-footer {
+      padding: 22px 0 28px;
+      border-top: 3px solid var(--brown);
+      background: var(--light);
+      text-align: center;
+    }
+    .site-footer p {
+      margin: 0;
+      font-family: var(--hand);
+      font-weight: 700;
+      color: var(--brown);
+    }
+    @media (max-width: 800px) {
+      .sets { grid-template-columns: 1fr; }
+      .site-nav .wrap { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <span class="pepo-signature" aria-hidden="true">Pepo Studios</span>
+  <header class="site-nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 140" role="img" aria-label="Pepo Studios paper rocket logo">
+          <g transform="rotate(14 64 72)">
+            <polygon points="52,96 64,122 76,96" fill="#f0b429"/>
+            <polygon points="64,8 84,44 64,38 44,44" fill="#f0b429"/>
+            <polygon points="46,42 82,42 80,98 48,98" fill="#ffd23f"/>
+            <circle cx="64" cy="66" r="13" fill="#fff4c4" stroke="#3a2a14" stroke-width="2.4"/>
+            <text x="64" y="72" text-anchor="middle" font-family="Pacifico" font-size="18" fill="#3a2a14">P</text>
+          </g>
+        </svg>
+        <span>Pepo Studios</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="index.html#christmas-decorations">Christmas decorations</a>
+        <a href="https://payhip.com/PepoStudios" target="_blank" rel="noopener">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="hero wrap">
+      <h1>Christmas Window Spray Stencils</h1>
+      <p class="lead">Pay what you want if you want. There's no upper limit.</p>
+    </header>
+
+    <div class="wrap sets">
+      <article class="set-card" aria-labelledby="set-17-title">
+        <h2 id="set-17-title">Set of 17</h2>
+        <img src="images/stencils/PAYHIP_Xmas-Stencils-17_Cover_T1.png" width="1280" height="1280" alt="Christmas Window Spray Stencils, Set of 17, shown as white spray designs on a window">
+        <div class="downloads">
+          <a class="size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-17_A4.pdf" download>A4</a>
+          <a class="size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-17_A5.pdf" download>A5</a>
+          <a class="size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-17_A6.pdf" download>A6</a>
+          <p class="a6-warn">A6 size: bridges are thin, cut slowly with a sharp craft knife.</p>
+        </div>
+      </article>
+
+      <article class="set-card" aria-labelledby="set-u-title">
+        <h2 id="set-u-title">U1 to U15</h2>
+        <img src="images/stencils/PAYHIP_Xmas-Stencils-U1-U15_Cover_T1.png" width="1280" height="1280" alt="Christmas Window Spray Stencils, U1 to U15, including a koala, kangaroo, wreath, mistletoe, Merry Christmas lettering and candles on a shop window">
+        <div class="downloads">
+          <a class="size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-U1-U15_A4.pdf" download>A4</a>
+          <a class="size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-U1-U15_A5.pdf" download>A5</a>
+          <a class="size-btn" href="downloads/stencils/Pepo-Xmas-Stencils-U1-U15_A6.pdf" download>A6</a>
+          <p class="a6-warn">A6 size: bridges are thin, cut slowly with a sharp craft knife.</p>
+        </div>
+      </article>
+    </div>
+
+    <section class="support wrap" aria-labelledby="support-title">
+      <div class="support-box">
+        <h2 id="support-title" class="visually-hidden">Support</h2>
+        <p class="lead">Pay what you want if you want. There's no upper limit.</p>
+        <p class="support-links"><a href="index.html#payid">Support Pepo Studios on the homepage</a>, or use the <a href="https://payhip.com/PepoStudios" target="_blank" rel="noopener">Payhip shop</a> button to pay by card or PayPal.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Pepo Studios · pepostudios.au</p>
+    </div>
+  </footer>
+</body>
+</html>
